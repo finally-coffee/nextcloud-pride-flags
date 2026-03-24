@@ -4,6 +4,7 @@
 		<div class="server-settings folder-flavour" style="margin-left: 40px; display: flex;">
 			<label for="server-settings-folder-flavour-select" style="display: flex; width: 100px;">Folders</label>
 			<select id="server-settings-folder-flavour-select" style="display: flex; width: 200px;">
+				<option value='default'>Default</option>
 				<option value='pride'>Pride</option>
 				<option value='trans'>Trans Pride</option>
 				<option value='pan'>Pansexual Pride</option>
@@ -20,6 +21,7 @@
 		<div class="server-settings button-flavour" style="margin-left: 40px; display: flex;">
 			<label for="server-settings-button-flavour-select" style="display: flex; width: 100px;">Buttons</label>
 			<select id="server-settings-button-flavour-select" style="display: flex; width: 200px;">
+				<option value='default'>Default</option>
 				<option value='pride'>Pride</option>
 				<option value='trans'>Trans Pride</option>
 				<option value='pan'>Pansexual Pride</option>

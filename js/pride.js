@@ -100,13 +100,18 @@ fetch(OC.generateUrl('/apps/pride_flags/settings'))
 			node.id = 'pride_flag_settings';
 			document.head.prepend(node);
 		}
+		const isDefaultVariant = variant => !variant || variant === 'default';
+		const buttonStyle = isDefaultVariant(buttonVariant)
+			? ''
+			: `--image-background-pride-button: var(--image-background-pride-${buttonVariant});\n--image-background-pride-button-gradient: var(--image-background-pride-gradient-${buttonVariant});`;
+		const folderStyle = isDefaultVariant(folderVariant)
+			? ''
+			: `--image-background-pride-folder: var(--image-background-pride-${folderVariant});\n--image-background-pride-folder-gradient: var(--image-background-pride-gradient-${folderVariant});`;
 		const style_settings = document.querySelector('head > style#pride_flag_settings');
 		style_settings.textContent = `
 			body {
-				--image-background-pride-button: var(--image-background-pride-${buttonVariant});
-				--image-background-pride-folder: var(--image-background-pride-${folderVariant});
-				--image-background-pride-button-gradient: var(--image-background-pride-gradient-${buttonVariant});
-				--image-background-pride-folder-gradient: var(--image-background-pride-gradient-${folderVariant});
+				${buttonStyle}
+				${folderStyle}
 		}
 		`;
 	});
